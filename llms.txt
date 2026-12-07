@@ -1,0 +1,9 @@
+# /Crown and Care Best Dentist in DHA Karachi | Dental Implants , Scaling & Advanced Dental Care/
+
+Canonical Origin: https://haseeb-demo.github.io/crown-and-care-best-dentist-in-dha-karachi-dental-implants-scaling-advanced-dental-care
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/crown-and-care-best-dentist-in-dha-karachi-dental-implants-scaling-advanced-dental-care/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/crown-and-care-best-dentist-in-dha-karachi-dental-implants-scaling-advanced-dental-care/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/crown-and-care-best-dentist-in-dha-karachi-dental-implants-scaling-advanced-dental-care/robots.txt): Crawler rules and permissions.
